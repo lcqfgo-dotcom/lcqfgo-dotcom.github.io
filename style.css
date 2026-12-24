@@ -1,0 +1,39 @@
+/* Same dark blue as the app's sign-in page */
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+html { background: #0d1626; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  min-height: 100dvh;
+  background: linear-gradient(135deg, #05090f 0%, #0d1626 45%, #161d36 100%) fixed;
+  color: #f4f5f7;
+  font: 16px/1.75 'Plus Jakarta Sans', system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+}
+a { color: #ffb48f; text-underline-offset: 3px; }
+a:focus-visible { outline: 2px solid #fff; outline-offset: 4px; border-radius: 2px; }
+.home {
+  min-height: 100vh;
+  min-height: 100dvh;
+  max-width: 30rem;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.home svg { width: 9rem; height: auto; }
+.home h1 { margin: 2.25rem 0 0.75rem; font-size: 1.75rem; line-height: 1.3; letter-spacing: -0.01em; }
+.home p { margin: 0 0 0.75rem; text-wrap: balance; }
+.home .quiet { color: #9aa8c2; font-size: 0.9375rem; }
+.home nav { margin-top: 1.5rem; }
+.text { max-width: 40rem; margin: 0 auto; padding: 3rem 1.5rem 5rem; }
+.text h1 { margin: 1.5rem 0 0.25rem; font-size: 1.75rem; line-height: 1.3; }
+.text h2 { margin: 2.25rem 0 0.5rem; font-size: 1.125rem; line-height: 1.4; }
+.text p, .text ul { margin: 0 0 0.75rem; }
+.text ul { padding-left: 1.25rem; }
+.text li { margin-bottom: 0.375rem; }
+.text .date { color: #9aa8c2; font-size: 0.9375rem; }
+.text section[lang='en'] { margin-top: 4rem; padding-top: 1px; }
